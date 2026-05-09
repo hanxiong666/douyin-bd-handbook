@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抖音达人BD管理手册</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: #f5f5f7; color: #1d1d1f; line-height: 1.8; }
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+        h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; color: #000; }
+        .subtitle { font-size: 14px; color: #86868b; margin-bottom: 48px; }
+        h2 { font-size: 22px; font-weight: 600; margin-top: 48px; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 2px solid #000; }
+        h3 { font-size: 17px; font-weight: 600; margin-top: 28px; margin-bottom: 12px; color: #1d1d1f; }
+        p { margin-bottom: 12px; font-size: 15px; }
+        .card { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+        .card-title { font-size: 16px; font-weight: 600; margin-bottom: 12px; }
+        table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+        th { background: #1d1d1f; color: #fff; padding: 10px 12px; text-align: left; font-weight: 500; }
+        td { padding: 10px 12px; border-bottom: 1px solid #e5e5e7; }
+        tr:hover td { background: #f5f5f7; }
+        .tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; margin-right: 6px; }
+        .tag-red { background: #fee; color: #d00; }
+        .tag-green { background: #efe; color: #080; }
+        .tag-blue { background: #eef; color: #008; }
+        .tag-orange { background: #fef3e0; color: #e65100; }
+        .highlight { background: #fffde7; border-left: 4px solid #ffd600; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 16px 0; font-size: 14px; }
+        .script-box { background: #f0f4f8; border-radius: 8px; padding: 16px 20px; margin: 12px 0; font-size: 14px; line-height: 2; border: 1px solid #e0e6ed; }
+        .section-num { display: inline-block; width: 28px; height: 28px; background: #000; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-size: 13px; font-weight: 600; margin-right: 8px; }
+        .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+        .kpi-item { background: #fff; border: 1px solid #e5e5e7; border-radius: 8px; padding: 16px; text-align: center; }
+        .kpi-num { font-size: 28px; font-weight: 700; color: #000; }
+        .kpi-label { font-size: 12px; color: #86868b; margin-top: 4px; }
+        .flow-step { display: flex; align-items: flex-start; margin-bottom: 16px; }
+        .flow-dot { width: 10px; height: 10px; background: #000; border-radius: 50%; margin-top: 6px; margin-right: 12px; flex-shrink: 0; }
+        .flow-line { border-left: 2px solid #e5e5e7; margin-left: 4px; padding-left: 16px; padding-bottom: 16px; }
+        .checklist { list-style: none; padding: 0; }
+        .checklist li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 14px; }
+        .checklist li:before { content: "☐ "; color: #86868b; }
+        .boss-section { background: #1d1d1f; color: #fff; border-radius: 12px; padding: 32px; margin-top: 48px; }
+        .boss-section h2 { color: #fff; border-bottom-color: #444; }
+        .boss-section table th { background: #333; }
+        .boss-section table td { border-bottom-color: #333; color: #e5e5e7; }
+        .boss-section tr:hover td { background: #2a2a2a; }
+        .boss-section .highlight { background: #2a2a2a; border-left-color: #ffd600; color: #e5e5e7; }
+        @media (max-width: 600px) { .kpi-grid { grid-template-columns: 1fr; } .container { padding: 20px 16px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<h1>抖音达人BD管理手册</h1>
+<p class="subtitle">适用团队：达人BD组 · 版本：2026年5月 · 密级：内部</p>
+
+<!-- ========== 第一章 ========== -->
+<h2><span class="section-num">1</span> 你的核心任务</h2>
+<div class="card">
+    <p><strong>一句话：找到能帮我们卖货的抖音达人，建立合作，持续出单。</strong></p>
+    <p>你的工作不是"发消息"，是"让达人愿意拍视频帮我们卖杯子"。每一条消息、每一次寄样、每一次跟进，都在服务这个目标。</p>
+</div>
+
+<!-- ========== 第二章 ========== -->
+<h2><span class="section-num">2</span> 达人筛选标准</h2>
+
+<h3>必须满足的条件</h3>
+<table>
+    <tr><th>维度</th><th>标准</th><th>原因</th></tr>
+    <tr><td>粉丝画像</td><td>25-40岁为主，有运动/户外/生活/好物标签</td><td>跟产品人群吻合</td></tr>
+    <tr><td>带货能力</td><td>近30天有带货记录，GMV > ¥10,000</td><td>证明能卖货</td></tr>
+    <tr><td>客单价</td><td>常带¥80-300的产品</td><td>跟我们价位匹配</td></tr>
+    <tr><td>粉丝量</td><td>5-50万优先</td><td>性价比最高</td></tr>
+</table>
+
+<h3>优先级分级</h3>
+<table>
+    <tr><th>等级</th><th>画像</th><th>投入程度</th></tr>
+    <tr><td><span class="tag tag-red">S级</span></td><td>10-50万粉 + 近期带过同类品（水杯/保温杯/户外装备）+ 单条视频GMV>5000</td><td>重点跟进，可提高佣金/寄多款样品</td></tr>
+    <tr><td><span class="tag tag-orange">A级</span></td><td>5-30万粉 + 生活好物/测评类 + 有带货数据</td><td>标准流程跟进</td></tr>
+    <tr><td><span class="tag tag-blue">B级</span></td><td>1-5万粉 + 内容质量高但带货数据少</td><td>低成本试合作（纯佣，不寄太多样）</td></tr>
+    <tr><td><span class="tag tag-green">观望</span></td><td>粉丝多但从没带过货 / 客单价不匹配</td><td>先加微信观察，不主动投入</td></tr>
+</table>
+
+<h3>筛选工具</h3>
+<p>蝉妈妈 / 飞瓜数据 / 抖查查 —— 按"品类+客单价+粉丝画像"筛选，每天出一份达人名单，不低于15个新达人/人/天。</p>
+
+<!-- ========== 第三章 ========== -->
+<h2><span class="section-num">3</span> 合作模式与佣金</h2>
+<table>
+    <tr><th>模式</th><th>适用达人</th><th>佣金/费用</th><th>备注</th></tr>
+    <tr><td>纯佣合作</td><td>5-50万粉中腰部</td><td>20-30%</td><td>主力模式，跑量</td></tr>
+    <tr><td>寄样+纯佣</td><td>1-10万粉优质小达人</td><td>15-25% + 免费样品</td><td>低成本试错</td></tr>
+    <tr><td>坑位费+佣金</td><td>50万+头部</td><td>视ROI核算</td><td>初期少碰，有标杆案例后再谈</td></tr>
+    <tr><td>长期绑定</td><td>合作3次以上且单条GMV>1万的达人</td><td>佣金+2%额外返点 + 新品首发权</td><td>重点维护</td></tr>
+</table>
+
+<div class="highlight">
+    <strong>寄样红线：</strong>粉丝>5万且近期有带货数据 → 免费寄；粉丝<5万但内容质量好 → 寄1个试；纯要白嫖无带货记录 → 不寄。每次寄样登记在《寄样表》里，30天内未出视频的标记为"无效寄样"。
+</div>
+
+<!-- ========== 第四章 ========== -->
+<h2><span class="section-num">4</span> 触达话术模板</h2>
+
+<h3>首次私信（第一条消息）</h3>
+<div class="script-box">
+    XX老师好！刷到您那条【写具体视频标题/内容描述】，数据很好👍<br><br>
+    我们是做运动户外水杯的工厂品牌，爆款客单价129-229元，佣金25%起，免费寄样。<br><br>
+    产品卖点突出（两种喝水方式一秒切换），之前跟XX达人合作单条卖了XXX单。<br><br>
+    感兴趣的话我把样品和产品资料发您看看？🙏
+</div>
+
+<h3>48h未回复 · 第二次触达</h3>
+<div class="script-box">
+    XX老师～上次给您发的水杯不知道看到没？<br><br>
+    这是我们最近合作达人拍的视频效果（附链接/截图），数据还不错。<br><br>
+    产品实物比图片好看很多，要不我先寄个样品您感受一下？不合适不用拍～
+</div>
+
+<h3>达人回复"看看产品" · 跟进</h3>
+<div class="script-box">
+    好的！这是我们主推款的详细资料（附产品卡片）<br><br>
+    📦 我今天就安排寄样给您，麻烦发个收货地址～<br>
+    💰 佣金25%，如果数据好咱们可以长期合作加返点<br>
+    📝 拍摄方向不限制，您自由发挥就好，我可以提供一些卖点参考<br><br>
+    您方便加个微信吗？后续沟通更快～
+</div>
+
+<div class="highlight">
+    <strong>话术核心原则：</strong><br>
+    ① 开头必须提到他的具体内容（证明你看过，不是群发）<br>
+    ② 利益点前置（佣金+免费寄）<br>
+    ③ 降低门槛（先看看/先寄样/不合适不用拍）<br>
+    ④ 有案例背书（其他达人的数据）
+</div>
+
+<!-- ========== 第五章 ========== -->
+<h2><span class="section-num">5</span> 跟进全流程SOP</h2>
+
+<table>
+    <tr><th>阶段</th><th>时间节点</th><th>具体动作</th><th>目标</th></tr>
+    <tr><td>首次触达</td><td>Day 0</td><td>发私信/星图消息</td><td>获得回复</td></tr>
+    <tr><td>未回复跟进</td><td>Day 2</td><td>换角度二次触达（发视频案例）</td><td>获得回复</td></tr>
+    <tr><td>三次未回复</td><td>Day 7</td><td>标记"暂缓"，30天后再触达</td><td>不浪费精力</td></tr>
+    <tr><td>已回复有兴趣</td><td>当天</td><td>发资料+要地址+当天寄样</td><td>趁热打铁</td></tr>
+    <tr><td>已寄样</td><td>到货后1-2天</td><td>问收到没、体验如何、发拍摄建议</td><td>推动出视频</td></tr>
+    <tr><td>寄样7天未出视频</td><td>Day 7</td><td>轻推一次："最近有排期拍吗？"</td><td>催而不压</td></tr>
+    <tr><td>寄样14天未出视频</td><td>Day 14</td><td>标记"低效达人"，暂停后续投入</td><td>止损</td></tr>
+    <tr><td>已出视频</td><td>发布当天</td><td>①看数据 ②达人群/朋友圈夸他 ③好的追加合作</td><td>维护关系+放大成果</td></tr>
+    <tr><td>视频爆了</td><td>24h内</td><td>①沟通追加库存 ②谈长期合作 ③要授权转做投流素材</td><td>最大化收益</td></tr>
+    <tr><td>长期合作达人</td><td>每周</td><td>新品优先给、独家优惠码、节日关怀</td><td>绑定核心达人</td></tr>
+</table>
+
+<!-- ========== 第六章 ========== -->
+<h2><span class="section-num">6</span> 每周KPI指标</h2>
+
+<div class="kpi-grid">
+    <div class="kpi-item"><div class="kpi-num">≥50</div><div class="kpi-label">每人每周触达达人数</div></div>
+    <div class="kpi-item"><div class="kpi-num">≥15%</div><div class="kpi-label">回复率</div></div>
+    <div class="kpi-item"><div class="kpi-num">≥8</div><div class="kpi-label">每周寄样数</div></div>
+    <div class="kpi-item"><div class="kpi-num">≥3</div><div class="kpi-label">每周实际出视频数</div></div>
+    <div class="kpi-item"><div class="kpi-num">递增</div><div class="kpi-label">达人带货GMV（周）</div></div>
+    <div class="kpi-item"><div class="kpi-num">≥20%</div><div class="kpi-label">寄样转化率（寄样→出视频）</div></div>
+</div>
+
+<div class="highlight">
+    <strong>考核周期：</strong>按周统计，每周一汇总上周数据。连续2周未达标需面谈调整。
+</div>
+
+<!-- ========== 第七章 ========== -->
+<h2><span class="section-num">7</span> 每日工作流程</h2>
+
+<table>
+    <tr><th>时间段</th><th>动作</th><th>产出</th></tr>
+    <tr><td>9:00-10:00</td><td>筛选今日达人名单（≥15个/人）</td><td>达人清单表更新</td></tr>
+    <tr><td>10:00-12:00</td><td>逐个触达（写个性化私信）</td><td>消息已发</td></tr>
+    <tr><td>13:30-15:00</td><td>跟进已有线索（回复消息、寄样安排、催视频）</td><td>跟进记录更新</td></tr>
+    <tr><td>15:00-17:00</td><td>继续触达 + 研究爆款视频/竞品达人</td><td>学习笔记</td></tr>
+    <tr><td>17:00-17:30</td><td>填写今日日报</td><td>日报提交</td></tr>
+</table>
+
+<!-- ========== 第八章 ========== -->
+<h2><span class="section-num">8</span> 日报模板</h2>
+<div class="card">
+    <p><strong>每日17:30前提交，格式如下：</strong></p>
+    <table>
+        <tr><th>项目</th><th>今日数据</th></tr>
+        <tr><td>新触达达人数</td><td>__个</td></tr>
+        <tr><td>获得回复数</td><td>__个</td></tr>
+        <tr><td>新建合作意向</td><td>__个（附达人名）</td></tr>
+        <tr><td>今日寄样</td><td>__个（附达人名+快递单号）</td></tr>
+        <tr><td>今日达人出视频</td><td>__条（附链接）</td></tr>
+        <tr><td>今日达人GMV</td><td>¥____</td></tr>
+        <tr><td>明日计划重点</td><td>________</td></tr>
+        <tr><td>遇到的问题/需要支持</td><td>________</td></tr>
+    </table>
+</div>
+
+<!-- ========== 第九章 ========== -->
+<h2><span class="section-num">9</span> 两人分工与竞争机制</h2>
+<div class="card">
+    <h3>分工建议</h3>
+    <table>
+        <tr><th></th><th>BD-1</th><th>BD-2</th></tr>
+        <tr><td>主攻达人类型</td><td>运动/户外/男性向达人</td><td>生活好物/测评/女性向达人</td></tr>
+        <tr><td>粉丝区间</td><td>5-50万</td><td>5-50万</td></tr>
+        <tr><td>主推产品</td><td>运动户外款（大容量）</td><td>日常随手杯/咖啡杯</td></tr>
+    </table>
+
+    <h3>PK机制</h3>
+    <p>每周五公示本周数据排名：<strong>出视频数（40%）+ 达人GMV（40%）+ 回复率（20%）</strong></p>
+    <p>连续2周排名领先 → 奖励¥500 + 下周优先选达人<br>
+    连续2周垫底 → 面谈调整方法，第3周仍未改善 → 进入考察期</p>
+</div>
+
+<!-- ========== 老板专区 ========== -->
+<div class="boss-section">
+    <h2><span class="section-num">★</span> 老板跟进指南（仅管理者查看）</h2>
+
+    <h3>你需要做的三件事</h3>
+    <table>
+        <tr><th>频率</th><th>动作</th><th>花费时间</th></tr>
+        <tr><td>每天</td><td>扫一眼日报，只看3个数：<strong>触达数、回复率、出视频数</strong></td><td>2分钟</td></tr>
+        <tr><td>每周五</td><td>15分钟周会：每人说本周最有可能爆的达人是谁、卡在哪里</td><td>15分钟</td></tr>
+        <tr><td>每月底</td><td>看月度汇总：总GMV、寄样转化率、ROI、达人留存率</td><td>30分钟</td></tr>
+    </table>
+
+    <h3>日报怎么看（不是每行都看）</h3>
+    <div class="highlight">
+        <strong>只盯异常信号：</strong><br>
+        ❶ 触达数连续3天<10 → 人在摸鱼或方法不对<br>
+        ❷ 回复率连续低于10% → 话术有问题，要一起优化<br>
+        ❸ 寄样多但出视频少 → 达人筛选标准有问题，在给白嫖党寄样<br>
+        ❹ "遇到的问题"栏反复写同一个 → 需要你介入解决<br>
+    </div>
+
+    <h3>周会怎么开（15分钟）</h3>
+    <table>
+        <tr><th>环节</th><th>时间</th><th>内容</th></tr>
+        <tr><td>数据通报</td><td>3分钟</td><td>你念本周两人核心数据对比</td></tr>
+        <tr><td>每人汇报</td><td>各4分钟</td><td>每人说：① 本周最佳达人 ② 下周重点跟谁 ③ 卡在哪里</td></tr>
+        <tr><td>你的反馈</td><td>4分钟</td><td>指出问题 / 给资源 / 调方向</td></tr>
+    </table>
+
+    <h3>什么时候介入</h3>
+    <p>日常不管过程，只看结果。但这几种情况你要出手：</p>
+    <ul style="padding-left: 20px; margin-top: 8px;">
+        <li style="margin-bottom: 8px;">S级达人谈判卡住 → 你亲自出面/加微信聊</li>
+        <li style="margin-bottom: 8px;">连续2周GMV没有增长 → 一起复盘方法是否需要调整</li>
+        <li style="margin-bottom: 8px;">BD提出要坑位费合作 → 你来判断ROI是否值得</li>
+        <li style="margin-bottom: 8px;">某个达人爆了 → 你决定是否追加投入/谈独家</li>
+    </ul>
+
+    <h3>激励与淘汰</h3>
+    <table>
+        <tr><th>情况</th><th>动作</th></tr>
+        <tr><td>月GMV持续增长 + 达人出视频率>20%</td><td>加薪/提成比例上调</td></tr>
+        <tr><td>连续1个月GMV为0</td><td>考察2周，无改善辞退</td></tr>
+        <tr><td>某BD带来一个月销>10万的达人</td><td>即时奖金¥1000-2000</td></tr>
+    </table>
+
+    <h3>BD反馈给你的格式</h3>
+    <div class="highlight">
+        <strong>日报：</strong>每天17:30微信/飞书发你，你只扫数字不用回复（除非有异常）<br><br>
+        <strong>周报：</strong>每周五下午周会前发一份周汇总表（触达数/回复数/寄样数/出视频数/GMV），会上口头补充重点<br><br>
+        <strong>即时汇报：</strong>遇到S级达人/达人爆单/需要审批坑位费 → 随时微信找你<br><br>
+        <strong>月报：</strong>每月最后一天提交月度总结（数据+Top5达人+下月计划）
+    </div>
+</div>
+
+<!-- ========== 附录 ========== -->
+<h2><span class="section-num">+</span> 附录：快速起量杠杆</h2>
+<div class="card">
+    <h3>除了BD一个个聊之外，这些事能加速：</h3>
+    <table>
+        <tr><th>动作</th><th>效果</th><th>谁来做</th></tr>
+        <tr><td>精选联盟挂品，佣金设到25-30%</td><td>达人自己找上门</td><td>运营配合</td></tr>
+        <tr><td>先打出1个标杆案例视频</td><td>拿案例谈其他达人，转化翻倍</td><td>BD重点攻一个</td></tr>
+        <tr><td>进达人选品群/MCN群</td><td>一次触达几十个达人</td><td>BD日常渗透</td></tr>
+        <tr><td>爆款视频授权后投DOU+</td><td>放大已验证的内容</td><td>投放配合</td></tr>
+        <tr><td>老达人转介绍激励（+2%佣金）</td><td>最低成本获新达人</td><td>BD维护时提</td></tr>
+    </table>
+</div>
+
+<p style="text-align: center; color: #86868b; margin-top: 60px; font-size: 12px;">
+    — 内部文档 · 请勿外传 · 2026年5月 —
+</p>
+
+</div>
+</body>
+</html>
